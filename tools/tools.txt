@@ -45,7 +45,7 @@ kubectl v1.37.3 https://dl.k8s.io/release/{v}/bin/linux/amd64/kubectl .sha256 ku
 # renovate: datasource=github-releases depName=int128/kubelogin
 kubelogin v1.36.4 https://github.com/int128/kubelogin/releases/download/{v}/kubelogin_linux_amd64.zip .sha256 kubelogin:kubectl-oidc_login LICENSE
 # renovate: datasource=github-releases depName=skyhook-io/radar
-kubectl-radar v1.21.4 https://github.com/skyhook-io/radar/releases/download/{v}/radar_{v}_linux_amd64.tar.gz https://github.com/skyhook-io/radar/releases/download/{v}/checksums.txt kubectl-radar LICENSE https://github.com/skyhook-io/radar/archive/refs/tags/{v}.tar.gz
+kubectl-radar v1.21.5 https://github.com/skyhook-io/radar/releases/download/{v}/radar_{v}_linux_amd64.tar.gz https://github.com/skyhook-io/radar/releases/download/{v}/checksums.txt kubectl-radar LICENSE https://github.com/skyhook-io/radar/archive/refs/tags/{v}.tar.gz
 # renovate: datasource=github-releases depName=helm/helm
 helm v4.3.2 https://get.helm.sh/helm-{v}-linux-amd64.tar.gz .sha256sum linux-amd64/helm linux-amd64/LICENSE
 # renovate: datasource=github-releases depName=helmfile/helmfile
@@ -67,7 +67,7 @@ sops v3.13.3 https://github.com/getsops/sops/releases/download/{v}/sops-{v}.linu
 # Signs and verifies the images (fedora-bootc's just cosign-keygen and just
 # verify).
 # renovate: datasource=github-releases depName=sigstore/cosign
-cosign v3.1.5 https://github.com/sigstore/cosign/releases/download/{v}/cosign-linux-amd64 https://github.com/sigstore/cosign/releases/download/{v}/cosign_checksums.txt cosign-linux-amd64:cosign https://raw.githubusercontent.com/sigstore/cosign/{v}/LICENSE#sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4,https://raw.githubusercontent.com/sigstore/cosign/{v}/COPYRIGHT.txt#sha256:6622d1d495e7d3a0e574c65e872f823cecbe585e25708d2223a28db016229119 https://github.com/sigstore/cosign/archive/refs/tags/{v}.tar.gz
+cosign v3.1.6 https://github.com/sigstore/cosign/releases/download/{v}/cosign-linux-amd64 https://github.com/sigstore/cosign/releases/download/{v}/cosign_checksums.txt cosign-linux-amd64:cosign https://raw.githubusercontent.com/sigstore/cosign/{v}/LICENSE#sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4,https://raw.githubusercontent.com/sigstore/cosign/{v}/COPYRIGHT.txt#sha256:6622d1d495e7d3a0e574c65e872f823cecbe585e25708d2223a28db016229119 https://github.com/sigstore/cosign/archive/refs/tags/{v}.tar.gz
 # Boots a bootc image in a throwaway VM (fedora-bootc's just qcow2 and just
 # demo-user). Both builds move it out of PATH, behind a bcvk that runs it on
 # the host, where the podman and qemu it drives are
@@ -131,7 +131,7 @@ fd v10.5.2 https://github.com/sharkdp/fd/releases/download/{v}/fd-{v}-x86_64-unk
 # renovate: datasource=github-releases depName=casey/just
 just 1.59.0 https://github.com/casey/just/releases/download/{v}/just-{v}-x86_64-unknown-linux-musl.tar.gz https://github.com/casey/just/releases/download/{v}/SHA256SUMS just LICENSE https://github.com/casey/just/archive/refs/tags/{v}.tar.gz
 # renovate: datasource=github-releases depName=cli/cli
-gh v2.105.0 https://github.com/cli/cli/releases/download/{v}/gh_{n}_linux_amd64.tar.gz https://github.com/cli/cli/releases/download/{v}/gh_{n}_checksums.txt gh_{n}_linux_amd64/bin/gh gh_{n}_linux_amd64/LICENSE https://github.com/cli/cli/archive/refs/tags/{v}.tar.gz
+gh v2.106.0 https://github.com/cli/cli/releases/download/{v}/gh_{n}_linux_amd64.tar.gz https://github.com/cli/cli/releases/download/{v}/gh_{n}_checksums.txt gh_{n}_linux_amd64/bin/gh gh_{n}_linux_amd64/LICENSE https://github.com/cli/cli/archive/refs/tags/{v}.tar.gz
 # yq's checksums file holds twenty hashes per asset, not a sha256 list.
 # renovate: datasource=github-release-attachments depName=mikefarah/yq
 yq v4.54.3 https://github.com/mikefarah/yq/releases/download/{v}/yq_linux_amd64 sha256:129534601871538efe0ba4c5e62a34fb1d5f469bcb975c4fddeb467d82974973 yq_linux_amd64:yq https://raw.githubusercontent.com/mikefarah/yq/{v}/LICENSE#sha256:697db34dabb21562fe84487a2ccd031fbd45382b89c2cbdec8ef31682c486040 https://github.com/mikefarah/yq/archive/refs/tags/{v}.tar.gz
