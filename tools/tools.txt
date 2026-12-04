@@ -59,7 +59,7 @@ talhelper v3.1.17 https://github.com/budimanjojo/talhelper/releases/download/{v}
 # renovate: datasource=github-releases depName=google/go-containerregistry
 go-containerregistry v0.22.1 https://github.com/google/go-containerregistry/releases/download/{v}/go-containerregistry_Linux_x86_64.tar.gz https://github.com/google/go-containerregistry/releases/download/{v}/checksums.txt crane,gcrane,krane LICENSE
 # renovate: datasource=github-releases depName=aquasecurity/trivy
-trivy v0.76.2 https://github.com/aquasecurity/trivy/releases/download/{v}/trivy_{n}_Linux-64bit.tar.gz https://github.com/aquasecurity/trivy/releases/download/{v}/trivy_{n}_checksums.txt trivy LICENSE,https://raw.githubusercontent.com/aquasecurity/trivy/{v}/NOTICE#sha256:aed9bc6dab87c6f6567d20bf0f5c0433a8ccd3ad7873322cf79b9244eb720a1f https://github.com/aquasecurity/trivy/archive/refs/tags/{v}.tar.gz
+trivy v0.77.0 https://github.com/aquasecurity/trivy/releases/download/{v}/trivy_{n}_Linux-64bit.tar.gz https://github.com/aquasecurity/trivy/releases/download/{v}/trivy_{n}_checksums.txt trivy LICENSE,https://raw.githubusercontent.com/aquasecurity/trivy/{v}/NOTICE#sha256:aed9bc6dab87c6f6567d20bf0f5c0433a8ccd3ad7873322cf79b9244eb720a1f https://github.com/aquasecurity/trivy/archive/refs/tags/{v}.tar.gz
 # renovate: datasource=github-releases depName=pete911/certinfo
 certinfo v1.0.41 https://github.com/pete911/certinfo/releases/download/{v}/certinfo_{n}_linux_amd64.tar.gz https://github.com/pete911/certinfo/releases/download/{v}/checksums.txt certinfo LICENSE
 # renovate: datasource=github-releases depName=getsops/sops
@@ -92,7 +92,7 @@ gofumpt v0.12.0 go:mvdan.cc/gofumpt - gofumpt LICENSE,LICENSE.google
 golangci-lint v2.15.0 https://github.com/golangci/golangci-lint/releases/download/{v}/golangci-lint-{n}-linux-amd64.tar.gz https://github.com/golangci/golangci-lint/releases/download/{v}/golangci-lint-{n}-checksums.txt golangci-lint-{n}-linux-amd64/golangci-lint golangci-lint-{n}-linux-amd64/LICENSE https://github.com/golangci/golangci-lint/archive/refs/tags/{v}.tar.gz
 # age publishes no sha256 (only Sigsum proofs), so it is built from its module.
 # renovate: datasource=go depName=filippo.io/age
-age v1.3.2 go:filippo.io/age/cmd/... - age,age-keygen,age-inspect,age-plugin-batchpass LICENSE
+age v1.4.0 go:filippo.io/age/cmd/... - age,age-keygen,age-inspect,age-plugin-batchpass LICENSE
 # --- Protocol Buffers ----------------------------------------------------------
 # protoc finds the well-known types (google/protobuf/*.proto) in ../include.
 # renovate: datasource=github-release-attachments depName=protocolbuffers/protobuf
