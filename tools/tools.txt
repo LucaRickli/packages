@@ -123,7 +123,7 @@ fish 4.9.3 https://github.com/fish-shell/fish-shell/releases/download/{v}/fish-{
 # makes the Go and Deno here its own installs. The key is jdx's
 # (https://mise.jdx.dev/installing-mise.html).
 # renovate: datasource=github-releases depName=jdx/mise
-mise v2026.12.1 https://github.com/jdx/mise/releases/download/{v}/mise-{v}-linux-x64-musl.tar.gz https://github.com/jdx/mise/releases/download/{v}/SHASUMS256.txt,minisign:RWTC3g8W3z4RZK3V3qv7fa1QY4JEWyBtqIHW+85QlJpZc5yG+uNYNBSZ mise/bin/mise,mise/share/fish/vendor_conf.d/mise-activate.fish:share/fish/vendor_conf.d/mise-activate.fish mise/LICENSE https://github.com/jdx/mise/archive/refs/tags/{v}.tar.gz
+mise v2026.12.2 https://github.com/jdx/mise/releases/download/{v}/mise-{v}-linux-x64-musl.tar.gz https://github.com/jdx/mise/releases/download/{v}/SHASUMS256.txt,minisign:RWTC3g8W3z4RZK3V3qv7fa1QY4JEWyBtqIHW+85QlJpZc5yG+uNYNBSZ mise/bin/mise,mise/share/fish/vendor_conf.d/mise-activate.fish:share/fish/vendor_conf.d/mise-activate.fish mise/LICENSE https://github.com/jdx/mise/archive/refs/tags/{v}.tar.gz
 # renovate: datasource=github-releases depName=BurntSushi/ripgrep
 ripgrep 16.0.0 https://github.com/BurntSushi/ripgrep/releases/download/{v}/ripgrep-{v}-x86_64-unknown-linux-musl.tar.gz .sha256 ripgrep-{v}-x86_64-unknown-linux-musl/rg ripgrep-{v}-x86_64-unknown-linux-musl/COPYING,ripgrep-{v}-x86_64-unknown-linux-musl/LICENSE-MIT,ripgrep-{v}-x86_64-unknown-linux-musl/UNLICENSE
 # renovate: datasource=github-release-attachments depName=sharkdp/fd
@@ -136,7 +136,7 @@ gh v2.106.0 https://github.com/cli/cli/releases/download/{v}/gh_{n}_linux_amd64.
 # renovate: datasource=github-release-attachments depName=mikefarah/yq
 yq v4.54.3 https://github.com/mikefarah/yq/releases/download/{v}/yq_linux_amd64 sha256:129534601871538efe0ba4c5e62a34fb1d5f469bcb975c4fddeb467d82974973 yq_linux_amd64:yq https://raw.githubusercontent.com/mikefarah/yq/{v}/LICENSE#sha256:697db34dabb21562fe84487a2ccd031fbd45382b89c2cbdec8ef31682c486040 https://github.com/mikefarah/yq/archive/refs/tags/{v}.tar.gz
 # renovate: datasource=github-release-attachments depName=koalaman/shellcheck
-shellcheck v0.11.0 https://github.com/koalaman/shellcheck/releases/download/{v}/shellcheck-{v}.linux.x86_64.tar.xz sha256:8c3be12b05d5c177a04c29e3c78ce89ac86f1595681cab149b65b97c4e227198 shellcheck-{v}/shellcheck shellcheck-{v}/LICENSE.txt https://github.com/koalaman/shellcheck/archive/refs/tags/{v}.tar.gz
+shellcheck v0.12.0 https://github.com/koalaman/shellcheck/releases/download/{v}/shellcheck-{v}.linux.x86_64.tar.xz sha256:28827970d4166f58329182a0593f506ea54b40e34f18414ff43392baff9dc754 shellcheck-{v}/shellcheck shellcheck-{v}/LICENSE.txt https://github.com/koalaman/shellcheck/archive/refs/tags/{v}.tar.gz
 # Lints the workflows, with the shellcheck above for their run: blocks.
 # renovate: datasource=github-releases depName=rhysd/actionlint
 actionlint v1.7.12 https://github.com/rhysd/actionlint/releases/download/{v}/actionlint_{n}_linux_amd64.tar.gz https://github.com/rhysd/actionlint/releases/download/{v}/actionlint_{n}_checksums.txt actionlint LICENSE.txt
