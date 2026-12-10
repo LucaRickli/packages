@@ -47,7 +47,7 @@ kubelogin v1.36.5 https://github.com/int128/kubelogin/releases/download/{v}/kube
 # renovate: datasource=github-releases depName=skyhook-io/radar
 kubectl-radar v1.23.1 https://github.com/skyhook-io/radar/releases/download/{v}/radar_{v}_linux_amd64.tar.gz https://github.com/skyhook-io/radar/releases/download/{v}/checksums.txt kubectl-radar LICENSE https://github.com/skyhook-io/radar/archive/refs/tags/{v}.tar.gz
 # renovate: datasource=github-releases depName=helm/helm
-helm v4.3.2 https://get.helm.sh/helm-{v}-linux-amd64.tar.gz .sha256sum linux-amd64/helm linux-amd64/LICENSE
+helm v4.3.3 https://get.helm.sh/helm-{v}-linux-amd64.tar.gz .sha256sum linux-amd64/helm linux-amd64/LICENSE
 # renovate: datasource=github-releases depName=helmfile/helmfile
 helmfile v1.8.7 https://github.com/helmfile/helmfile/releases/download/{v}/helmfile_{n}_linux_amd64.tar.gz https://github.com/helmfile/helmfile/releases/download/{v}/helmfile_{n}_checksums.txt helmfile LICENSE https://github.com/helmfile/helmfile/archive/refs/tags/{v}.tar.gz
 # renovate: datasource=github-releases depName=fluxcd/flux2
