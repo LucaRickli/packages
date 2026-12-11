@@ -79,7 +79,7 @@ bcvk v0.22.0 https://github.com/bootc-dev/bcvk/releases/download/{v}/bcvk-x86_64
 # --- Go ----------------------------------------------------------------------
 # Go first: the go: lines below build with it.
 # renovate: datasource=golang-version depName=golang
-go 1.27.4 https://dl.google.com/go/go{v}.linux-amd64.tar.gz .sha256 go/:go/ go/LICENSE,go/PATENTS
+go 1.27.5 https://dl.google.com/go/go{v}.linux-amd64.tar.gz .sha256 go/:go/ go/LICENSE,go/PATENTS
 # renovate: datasource=go depName=golang.org/x/tools/gopls
 gopls v0.24.0 go:golang.org/x/tools/gopls - gopls LICENSE
 # renovate: datasource=go depName=github.com/go-delve/delve
