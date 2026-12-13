@@ -96,7 +96,7 @@ age v1.4.0 go:filippo.io/age/cmd/... - age,age-keygen,age-inspect,age-plugin-bat
 # --- Protocol Buffers ----------------------------------------------------------
 # protoc finds the well-known types (google/protobuf/*.proto) in ../include.
 # renovate: datasource=github-release-attachments depName=protocolbuffers/protobuf
-protoc v36.2 https://github.com/protocolbuffers/protobuf/releases/download/{v}/protoc-{n}-linux-x86_64.zip sha256:121f6c7afe1d4d0e3ea6aab9432038599250134cbf4474cb1167d2c7decd4278 bin/protoc,include/:include/ https://raw.githubusercontent.com/protocolbuffers/protobuf/{v}/LICENSE#sha256:6e5e117324afd944dcf67f36cf329843bc1a92229a8cd9bb573d7a83130fea7d
+protoc v37.0 https://github.com/protocolbuffers/protobuf/releases/download/{v}/protoc-{n}-linux-x86_64.zip sha256:afa8f4004b4c8f446c03359258f6819d57bf061e6a92d5d52b42949a28c6ba88 bin/protoc,include/:include/ https://raw.githubusercontent.com/protocolbuffers/protobuf/{v}/LICENSE#sha256:6e5e117324afd944dcf67f36cf329843bc1a92229a8cd9bb573d7a83130fea7d
 # renovate: datasource=github-releases depName=bufbuild/buf
 buf v1.76.0 https://github.com/bufbuild/buf/releases/download/{v}/buf-Linux-x86_64 https://github.com/bufbuild/buf/releases/download/{v}/sha256.txt buf-Linux-x86_64:buf https://raw.githubusercontent.com/bufbuild/buf/{v}/LICENSE#sha256:995b27237c0d8ef8c970d36da9e81f1472790ae18f3d7d5a966781b53d78f242
 # renovate: datasource=go depName=google.golang.org/protobuf
