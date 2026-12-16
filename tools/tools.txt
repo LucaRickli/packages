@@ -134,7 +134,7 @@ just 1.59.0 https://github.com/casey/just/releases/download/{v}/just-{v}-x86_64-
 gh v2.107.0 https://github.com/cli/cli/releases/download/{v}/gh_{n}_linux_amd64.tar.gz https://github.com/cli/cli/releases/download/{v}/gh_{n}_checksums.txt gh_{n}_linux_amd64/bin/gh gh_{n}_linux_amd64/LICENSE https://github.com/cli/cli/archive/refs/tags/{v}.tar.gz
 # yq's checksums file holds twenty hashes per asset, not a sha256 list.
 # renovate: datasource=github-release-attachments depName=mikefarah/yq
-yq v4.54.3 https://github.com/mikefarah/yq/releases/download/{v}/yq_linux_amd64 sha256:129534601871538efe0ba4c5e62a34fb1d5f469bcb975c4fddeb467d82974973 yq_linux_amd64:yq https://raw.githubusercontent.com/mikefarah/yq/{v}/LICENSE#sha256:697db34dabb21562fe84487a2ccd031fbd45382b89c2cbdec8ef31682c486040 https://github.com/mikefarah/yq/archive/refs/tags/{v}.tar.gz
+yq v4.55.1 https://github.com/mikefarah/yq/releases/download/{v}/yq_linux_amd64 sha256:6e92be74575f4a03255b0aff9f7fcba37071a26c955387d4f62ca21ed4e190e9 yq_linux_amd64:yq https://raw.githubusercontent.com/mikefarah/yq/{v}/LICENSE#sha256:697db34dabb21562fe84487a2ccd031fbd45382b89c2cbdec8ef31682c486040 https://github.com/mikefarah/yq/archive/refs/tags/{v}.tar.gz
 # renovate: datasource=github-release-attachments depName=koalaman/shellcheck
 shellcheck v0.12.0 https://github.com/koalaman/shellcheck/releases/download/{v}/shellcheck-{v}.linux.x86_64.tar.xz sha256:28827970d4166f58329182a0593f506ea54b40e34f18414ff43392baff9dc754 shellcheck-{v}/shellcheck shellcheck-{v}/LICENSE.txt https://github.com/koalaman/shellcheck/archive/refs/tags/{v}.tar.gz
 # Lints the workflows, with the shellcheck above for their run: blocks.
