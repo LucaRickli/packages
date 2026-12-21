@@ -12,7 +12,7 @@
 # license (extension/LICENSE.txt), so their license field is -.
 
 # renovate: datasource=github-releases depName=golang/vscode-go extractVersion=^v(?<version>.+)$
-golang.go 0.58.0 https://open-vsx.org/api/golang/Go/{v}/file/golang.Go-{v}.vsix https://open-vsx.org/api/golang/Go/{v}/file/golang.Go-{v}.sha256 golang.Go-{v}.vsix:share/vscode/vsix/golang.go.vsix -
+golang.go 0.60.0 https://open-vsx.org/api/golang/Go/{v}/file/golang.Go-{v}.vsix https://open-vsx.org/api/golang/Go/{v}/file/golang.Go-{v}.sha256 golang.Go-{v}.vsix:share/vscode/vsix/golang.go.vsix -
 # renovate: datasource=github-releases depName=denoland/vscode_deno
 denoland.vscode-deno 3.53.1 https://open-vsx.org/api/denoland/vscode-deno/{v}/file/denoland.vscode-deno-{v}.vsix https://open-vsx.org/api/denoland/vscode-deno/{v}/file/denoland.vscode-deno-{v}.sha256 denoland.vscode-deno-{v}.vsix:share/vscode/vsix/denoland.vscode-deno.vsix -
 # renovate: datasource=github-tags depName=bufbuild/vscode-buf
