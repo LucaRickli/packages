@@ -83,7 +83,7 @@ go 1.27.5 https://dl.google.com/go/go{v}.linux-amd64.tar.gz .sha256 go/:go/ go/L
 # renovate: datasource=go depName=golang.org/x/tools/gopls
 gopls v0.25.0 go:golang.org/x/tools/gopls - gopls LICENSE
 # renovate: datasource=go depName=github.com/go-delve/delve
-dlv v1.27.2 go:github.com/go-delve/delve/cmd/dlv - dlv LICENSE
+dlv v1.28.0 go:github.com/go-delve/delve/cmd/dlv - dlv LICENSE
 # renovate: datasource=github-releases depName=dominikh/go-tools
 staticcheck 2026.2.2 go:honnef.co/go/tools/cmd/staticcheck - staticcheck LICENSE,LICENSE-THIRD-PARTY
 # renovate: datasource=go depName=mvdan.cc/gofumpt
@@ -96,7 +96,7 @@ age v1.4.0 go:filippo.io/age/cmd/... - age,age-keygen,age-inspect,age-plugin-bat
 # --- Protocol Buffers ----------------------------------------------------------
 # protoc finds the well-known types (google/protobuf/*.proto) in ../include.
 # renovate: datasource=github-release-attachments depName=protocolbuffers/protobuf
-protoc v37.0 https://github.com/protocolbuffers/protobuf/releases/download/{v}/protoc-{n}-linux-x86_64.zip sha256:afa8f4004b4c8f446c03359258f6819d57bf061e6a92d5d52b42949a28c6ba88 bin/protoc,include/:include/ https://raw.githubusercontent.com/protocolbuffers/protobuf/{v}/LICENSE#sha256:6e5e117324afd944dcf67f36cf329843bc1a92229a8cd9bb573d7a83130fea7d
+protoc v37.1 https://github.com/protocolbuffers/protobuf/releases/download/{v}/protoc-{n}-linux-x86_64.zip sha256:46f17ec11a31c78aee697c1e588924b8a3c85d72ffbd10690f6b617a331e4bd8 bin/protoc,include/:include/ https://raw.githubusercontent.com/protocolbuffers/protobuf/{v}/LICENSE#sha256:6e5e117324afd944dcf67f36cf329843bc1a92229a8cd9bb573d7a83130fea7d
 # renovate: datasource=github-releases depName=bufbuild/buf
 buf v1.76.0 https://github.com/bufbuild/buf/releases/download/{v}/buf-Linux-x86_64 https://github.com/bufbuild/buf/releases/download/{v}/sha256.txt buf-Linux-x86_64:buf https://raw.githubusercontent.com/bufbuild/buf/{v}/LICENSE#sha256:995b27237c0d8ef8c970d36da9e81f1472790ae18f3d7d5a966781b53d78f242
 # renovate: datasource=go depName=google.golang.org/protobuf
@@ -123,7 +123,7 @@ fish 4.9.3 https://github.com/fish-shell/fish-shell/releases/download/{v}/fish-{
 # makes the Go and Deno here its own installs. The key is jdx's
 # (https://mise.jdx.dev/installing-mise.html).
 # renovate: datasource=github-releases depName=jdx/mise
-mise v2026.12.11 https://github.com/jdx/mise/releases/download/{v}/mise-{v}-linux-x64-musl.tar.gz https://github.com/jdx/mise/releases/download/{v}/SHASUMS256.txt,minisign:RWTC3g8W3z4RZK3V3qv7fa1QY4JEWyBtqIHW+85QlJpZc5yG+uNYNBSZ mise/bin/mise,mise/share/fish/vendor_conf.d/mise-activate.fish:share/fish/vendor_conf.d/mise-activate.fish mise/LICENSE https://github.com/jdx/mise/archive/refs/tags/{v}.tar.gz
+mise v2026.12.12 https://github.com/jdx/mise/releases/download/{v}/mise-{v}-linux-x64-musl.tar.gz https://github.com/jdx/mise/releases/download/{v}/SHASUMS256.txt,minisign:RWTC3g8W3z4RZK3V3qv7fa1QY4JEWyBtqIHW+85QlJpZc5yG+uNYNBSZ mise/bin/mise,mise/share/fish/vendor_conf.d/mise-activate.fish:share/fish/vendor_conf.d/mise-activate.fish mise/LICENSE https://github.com/jdx/mise/archive/refs/tags/{v}.tar.gz
 # renovate: datasource=github-releases depName=BurntSushi/ripgrep
 ripgrep 16.0.0 https://github.com/BurntSushi/ripgrep/releases/download/{v}/ripgrep-{v}-x86_64-unknown-linux-musl.tar.gz .sha256 ripgrep-{v}-x86_64-unknown-linux-musl/rg ripgrep-{v}-x86_64-unknown-linux-musl/COPYING,ripgrep-{v}-x86_64-unknown-linux-musl/LICENSE-MIT,ripgrep-{v}-x86_64-unknown-linux-musl/UNLICENSE
 # renovate: datasource=github-release-attachments depName=sharkdp/fd
