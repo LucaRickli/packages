@@ -21,6 +21,7 @@ talosctl version --client
 talhelper --version
 crane version
 trivy --version
+copa --version
 certinfo --version
 sops --version
 cosign version
