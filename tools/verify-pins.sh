@@ -100,6 +100,7 @@ talhelper               none         a checksums.txt in the release, nothing els
 go-containerregistry    slsa         asset https://github.com/google/go-containerregistry/releases/download/{v}/multiple.intoto.jsonl github.com/google/go-containerregistry
 trivy                   cosign       asset {asset}.sigstore.json https://github.com/aquasecurity/trivy/.github/workflows/reusable-release.yaml@refs/tags/{v}
 trivy                   attestation  aquasecurity/trivy .github/workflows/reusable-release.yaml
+copa                    release      project-copacetic/copacetic
 certinfo                none         a checksums.txt in the release, nothing else
 sops                    cosign       sums https://github.com/getsops/sops/releases/download/{v}/sops-{v}.checksums.sigstore.json https://github.com/getsops/sops/.github/workflows/release.yml@refs/tags/{v}
 cosign                  cosign       asset {asset}.sigstore.json keyless@projectsigstore.iam.gserviceaccount.com https://accounts.google.com
