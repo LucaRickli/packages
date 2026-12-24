@@ -121,7 +121,7 @@ rust 1.100.1 rustup - clippy,rustfmt,rust-src,rust-analyzer share/doc/rust/COPYR
 # fish, as on the host (the Flatpak's terminal runs it with your dotfiles). One
 # static binary with its functions built in; upstream publishes no sha256.
 # renovate: datasource=github-release-attachments depName=fish-shell/fish-shell
-fish 4.9.3 https://github.com/fish-shell/fish-shell/releases/download/{v}/fish-{v}-linux-x86_64.tar.xz sha256:8f643d10ad1abb0ef7072764c01ceb5cf61b2d373fda400cf60f0bad69b7e095 fish https://raw.githubusercontent.com/fish-shell/fish-shell/{v}/COPYING#sha256:41f2f3709337de306838f27cedebf345c5d4690f68ecced154d57349ca63b85a,https://raw.githubusercontent.com/fish-shell/fish-shell/{v}/doc_src/license.rst#sha256:194f4436b9446954e5fc283c04ec5c70a31ec3b9b01dec3a55c23cc4f8072fec https://github.com/fish-shell/fish-shell/archive/refs/tags/{v}.tar.gz
+fish 4.10.0 https://github.com/fish-shell/fish-shell/releases/download/{v}/fish-{v}-linux-x86_64.tar.xz sha256:94536e26ee0edfc849ca6fa51dd43250365d3f26f17340a1d54af1749c8ffae6 fish https://raw.githubusercontent.com/fish-shell/fish-shell/{v}/COPYING#sha256:41f2f3709337de306838f27cedebf345c5d4690f68ecced154d57349ca63b85a,https://raw.githubusercontent.com/fish-shell/fish-shell/{v}/doc_src/license.rst#sha256:194f4436b9446954e5fc283c04ec5c70a31ec3b9b01dec3a55c23cc4f8072fec https://github.com/fish-shell/fish-shell/archive/refs/tags/{v}.tar.gz
 # Other versions of the toolchains, per project (mise.toml), with its fish
 # file that activates it in every fish. mise-system.sh adds its settings and
 # makes the Go and Deno here its own installs. The key is jdx's
